@@ -29,6 +29,16 @@ about_draft: |-
 Reach out: ari@galexic.com
 
 experience:
+  - company: Pluribus Digital
+    role: Director of Engineering
+    start: "2026"
+    end: present
+    location: Remote
+    bullets:
+      - Lead engineering at Pluribus Digital, a digital services firm building software for federal agencies.
+    links:
+      - { label: "Pluribus Digital", url: "https://pluribusdigital.com/" }
+
   - company: Galexic
     role: CEO and Director of Engineering
     start: "2022-03"
